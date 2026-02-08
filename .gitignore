@@ -1,0 +1,9 @@
+# Node modules
+**/node_modules/
+
+# Electron build outputs
+electron/dist/
+electron/win-unpacked/
+
+# Logs
+*.log
